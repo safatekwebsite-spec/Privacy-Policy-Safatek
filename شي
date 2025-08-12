@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — CraftsFolio</title>
+  <style>
+    :root{--bg:#f7f9fb;--card:#ffffff;--accent:#0b5fff;--text:#0f1724;--muted:#556074}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.55;background:var(--bg);color:var(--text);margin:0;padding:24px}
+    .container{max-width:900px;margin:24px auto;padding:28px;background:var(--card);border-radius:12px;box-shadow:0 6px 24px rgba(12,38,63,0.08)}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo img{width:52px;height:52px;border-radius:10px;object-fit:cover}
+    h1{font-size:20px;margin:0}
+    .meta{color:var(--muted);font-size:13px}
+    h2{font-size:16px;margin-top:20px}
+    p{margin:10px 0}
+    ul{margin:10px 0 10px 20px}
+    footer{border-top:1px solid #eef2f6;margin-top:22px;padding-top:16px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    a{color:var(--accent);text-decoration:none}
+    .contact{font-size:14px}
+    @media (max-width:560px){body{padding:12px}.container{padding:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><img src="https://lh3.googleusercontent.com/d/1GtVp_i7hcaToytsOqrxPUwI9K6u8E9qx" alt="CraftsFolio Logo"></div>
+      <div>
+        <h1>Privacy Policy — CraftsFolio</h1>
+        <div class="meta">Effective Date: 9/8/2025</div>
+      </div>
+    </header>
+
+    <main>
+      <p>At <strong>CraftsFolio</strong>, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains what information we collect, how we use it, and the choices you have when using our web development, automation, and intelligent chatbot services.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We may collect the following categories of information when you interact with us:</p>
+      <ul>
+        <li><strong>Personal Information:</strong> Name, email address, phone number, billing information and other contact details you provide when requesting services or support.</li>
+        <li><strong>Business Information:</strong> Company name, website details, project requirements, and other business-related data provided during onboarding.</li>
+        <li><strong>Usage Data:</strong> Information about how you use our website and services (pages visited, features used, timestamps).</li>
+        <li><strong>Technical Data:</strong> IP address, browser type, device information, and operating system.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <p>We use the information we collect to:</p>
+      <ul>
+        <li>Provide, operate, and improve our web development, automation, and chatbot services.</li>
+        <li>Communicate with you about your projects, service updates, invoices, and support requests.</li>
+        <li>Customize and personalize the services according to your requirements.</li>
+        <li>Monitor usage, fix technical issues, and enhance security.</li>
+        <li>Comply with legal obligations and protect our legal rights.</li>
+      </ul>
+
+      <h2>3. Sharing and Disclosure</h2>
+      <p>We do not sell or trade your personal information. We may share your information in the following limited situations:</p>
+      <ul>
+        <li>With trusted service providers, contractors, and partners who perform services on our behalf (for example: hosting, payment processing, analytics, and email delivery).</li>
+        <li>When required by law, regulatory request, or legal process.</li>
+        <li>To protect the rights, property, or safety of CraftsFolio, our customers, or others.</li>
+      </ul>
+
+      <h2>4. Data Security</h2>
+      <p>We implement reasonable technical and organizational measures to protect personal data from unauthorized access, disclosure, alteration, or destruction. However, no method of transmission or storage is 100% secure — if you have concerns about your data, contact us using the details below.</p>
+
+      <h2>5. Data Retention</h2>
+      <p>We retain personal data only as long as necessary to fulfill the purposes outlined in this policy, to comply with legal obligations, or to resolve disputes. Retention periods vary depending on the type of information and our contractual and legal obligations.</p>
+
+      <h2>6. Your Rights</h2>
+      <p>Depending on your jurisdiction, you may have rights regarding your personal data, such as:</p>
+      <ul>
+        <li>Request access to the personal data we hold about you.</li>
+        <li>Request correction or deletion of inaccurate or incomplete data.</li>
+        <li>Object to or restrict certain processing activities.</li>
+        <li>Opt-out of marketing communications.</li>
+      </ul>
+      <p>To exercise these rights, please contact us at the information provided below. We will respond in accordance with applicable law.</p>
+
+      <h2>7. Cookies and Tracking</h2>
+      <p>Our website may use cookies and similar technologies to remember preferences, analyze site usage, and provide certain features. You can control cookies through your browser settings and other tools.</p>
+
+      <h2>8. Third-Party Services</h2>
+      <p>We may integrate or use third-party services (including platforms such as Meta) to provide features like analytics, authentication, marketing, or chatbot integrations. These third parties may process your information according to their own privacy policies. We recommend reviewing third-party privacy policies where appropriate.</p>
+
+      <h2>9. International Transfers</h2>
+      <p>If your data is transferred or accessed from outside your country, we will take steps to ensure appropriate safeguards are in place in accordance with applicable law.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. If we make material changes, we will post the revised policy on our website with an updated effective date.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>If you have questions, requests, or concerns about this Privacy Policy or our data practices, please contact us:</p>
+      <div class="contact">
+        <div>Email: <a href="mailto:service@craftsfolio.com">service@craftsfolio.com</a></div>
+        <div>Phone: <a href="tel:+972512740050">+972 51-274-0050</a></div>
+        <div>Website: <a href="https://craftsfolio.com/" target="_blank" rel="noopener">https://craftsfolio.com</a></div>
+      </div>
+
+    </main>
+
+    <footer>
+      <div>CraftsFolio — Privacy &amp; Data Protection</div>
+      <div>Effective Date: 9/8/2025</div>
+    </footer>
+  </div>
+</body>
+</html>
